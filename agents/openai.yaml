@@ -1,0 +1,5 @@
+interface:
+  display_name: "白榆宅邸追逐游戏"
+  short_description: "在白榆温特家别墅里潜行、翻窗，撑过二十回合迎来黎明。"
+  icon_small: "./assets/white-elm-villa-avatar-small.png"
+  icon_large: "./assets/white-elm-villa-avatar.png"
